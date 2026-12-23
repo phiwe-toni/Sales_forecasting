@@ -19,9 +19,9 @@ pd.set_option('display.max_columns', None)
 sns.set_style('whitegrid')
 
 # Load datasets (adjust file paths as necessary)
-sales_df = pd.read_csv('sales.csv')          # includes date, item_id, store_id, item_count
-items_df = pd.read_csv('items.csv')          # includes item_id, item_name, kcal, price
-stores_df = pd.read_csv('resturants.csv')        # includes resturants_id, resturant_name
+sales_df = pd.read_csv('sales.csv')          # date, item_id, item_count, price
+items_df = pd.read_csv('items.csv')          # id, store_id, name, kcal, cost
+stores_df = pd.read_csv('restaurants.csv')      # includes store IDs and names
 
 #Inspect Datasets
 # Basic info
